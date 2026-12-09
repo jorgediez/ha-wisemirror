@@ -1,10 +1,14 @@
 # WiseMirror for Home Assistant
 
+<!-- ha-marketplace:exclude-start -->
+
 [![Marketplace](https://img.shields.io/badge/Marketplace-Default-41BDF5.svg?logo=homeassistant&logoColor=white)](https://www.home-assistant.io/integrations/marketplace/)
 [![Release](https://img.shields.io/github/v/release/jorgediez/ha-wisemirror)](https://github.com/jorgediez/ha-wisemirror/releases)
 [![Validate](https://github.com/jorgediez/ha-wisemirror/actions/workflows/validate.yml/badge.svg)](https://github.com/jorgediez/ha-wisemirror/actions/workflows/validate.yml)
 [![Tests](https://github.com/jorgediez/ha-wisemirror/actions/workflows/tests.yml/badge.svg)](https://github.com/jorgediez/ha-wisemirror/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+<!-- ha-marketplace:exclude-end -->
 
 Local control of the **weather-station display** built into smart bathroom mirrors that are managed
 with the **WiseMirror** mobile app (sold under brands such as **Alasta**, **BYECOLD** or **GS Mirror**).
@@ -62,6 +66,8 @@ default because not all models support it.
   will find it again by its MAC address.
 - Home Assistant **2025.1** or newer. The integration icon is shown from 2026.3 onwards.
 
+<!-- ha-marketplace:exclude-start -->
+
 ## Installation
 
 ### Marketplace (recommended)
@@ -81,6 +87,8 @@ On Home Assistant releases before 2026.11, use HACS instead: search for **WiseMi
 1. Download the [latest release](https://github.com/jorgediez/ha-wisemirror/releases) (or this
    repository) and copy `custom_components/wisemirror` to `<config>/custom_components/wisemirror`.
 2. Restart Home Assistant.
+
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
